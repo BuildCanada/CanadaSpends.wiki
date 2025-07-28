@@ -25,7 +25,7 @@ If you're lucky, the data will already come in a CSV or JSON format. If it's pub
 
 
 ## Create the visualization
-You can create a script (or ask an LLM to do it) to create the Sankey visualization. Use the examples from [federal](src/components/Sankey/index.tsx) or [Ontario](data/ontario/sankey.json) for reference.
+You can create a script (or ask an LLM to do it) to create the Sankey visualization. Use the examples from [federal](https://github.com/BuildCanada/CanadaSpends/src/components/Sankey/index.tsx) or [Ontario](https://github.com/BuildCanada/CanadaSpends/data/ontario/sankey.json) for reference.
 
 ## Verify the data
 * [ ] Does `Revenue = Spending + Deficit/Surplus`?
