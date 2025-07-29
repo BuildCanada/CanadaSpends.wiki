@@ -18,8 +18,8 @@ These are usually in the government's *Public Accounts*. They're public and sear
 
 We're typically looking for two things:
 
-1. Granular spending data – Ideally, line-by-line expenses by ministry. For example, Ontario breaks down each ministry's spending [here](https://www.ontario.ca/page/public-accounts-ontario-2023-24#section-3).
-2. Audited reports – These are reviewed by an independent third-party and serve as the source of truth. Ontario's [Annual Reports](https://www.ontario.ca/page/public-accounts-2023-24-annual-report) and [Consolidated Financial Statements](https://www.ontario.ca/page/public-accounts-2023-24-consolidated-financial-statements) are a good example.
+1. **Granular spending data** – Ideally, line-by-line expenses by ministry. For example, Ontario breaks down each ministry's spending [here](https://www.ontario.ca/page/public-accounts-ontario-2023-24#section-3).
+2. **Audited reports** – These are reviewed by an independent third-party and serve as the source of truth. Ontario's [Annual Reports](https://www.ontario.ca/page/public-accounts-2023-24-annual-report) and [Consolidated Financial Statements](https://www.ontario.ca/page/public-accounts-2023-24-consolidated-financial-statements) are a good example.
 
 Note: Ontario's Annual Report summarizes figures by sector (e.g. health) whereas the line-by-line data is by ministry (e.g. Ministry of Health). These can't be directly compared.
 
