@@ -23,7 +23,7 @@ On these sites, we are typically looking for two things: (1) granular spending d
 
 For Ontario, you'll notice that the Annual Report reports figures by sector (i.e. health-related expenses) whereas the line-by-line expenses are by ministry (i.e. Ministry of Health). You can't directly compare and contrast these two.
 
-We had to dig in to find audited reports that reported expenses by Ministry (`Schedule 4: Expense by Ministry` in the Consolidated Financial Statements). Treating these numbers as the source of truth, we added an `Unreported` line item to every ministry to make the numbers add up. See spreadsheet [here](https://docs.google.com/spreadsheets/d/13IXbEx_Lu9FxYSOZkM9BHzHDICauj3TyRXfiGQHHnTU/edit?gid=1120240224#gid=1120240224) where we infilled the numbers. We're not sure why the numbers are different, presumably it's because one is audited whereas the expenses reported by each Ministry is not.
+We had to dig in to find audited reports that reported expenses by Ministry (`Schedule 4: Expense by Ministry` in the Consolidated Financial Statements). This let us compare. Treating audited numbers as the source of truth, we added an `Unreported` line item to every ministry to make the numbers add up. See spreadsheet [here](https://docs.google.com/spreadsheets/d/13IXbEx_Lu9FxYSOZkM9BHzHDICauj3TyRXfiGQHHnTU/edit?gid=1120240224#gid=1120240224) where we infilled the numbers. We're not sure why the numbers are different, presumably it's because one is audited whereas the expenses reported by each Ministry is not.
 
 ## Turn the data into a usable format
 If you're lucky, the data will already come in a CSV or JSON format. If it's published in a PDF, then you'll need to extract the data.
