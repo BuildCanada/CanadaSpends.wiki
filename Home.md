@@ -21,6 +21,9 @@ On these sites, we are typically looking for two things: (1) granular spending d
 1. Granular spending data – As mentioned, we are looking for as granular spending data as we can. [Here](https://www.ontario.ca/page/public-accounts-ontario-2023-24#section-3) is where we found they broke down line-by-line expense by each Ministry for Ontario.
 2. Audited reports – These are the final reports that are audited and put together by an independent third party. We treat these as the source of truth for what the final numbers should be. [Here](https://www.ontario.ca/page/public-accounts-2023-24-annual-report) is the example for Ontario, specifically we looked at the `Consolidated Financial Statements` [here](https://www.ontario.ca/page/public-accounts-2023-24-consolidated-financial-statements).
 
+For Ontario, you'll notice that the Annual Report reports figures by sector (i.e. health-related expenses) whereas the line-by-line expenses are by ministry (i.e. Ministry of Health). You can't directly compare and contrast these two.
+
+We had to dig in to find audited reports that reported expenses by Ministry (`Schedule 4: Expense by Ministry` in the Consolidated Financial Statements). Treating these numbers as the source of truth, we added an `Unreported` line item to every ministry to make the numbers add up. See spreadsheet [here](https://docs.google.com/spreadsheets/d/13IXbEx_Lu9FxYSOZkM9BHzHDICauj3TyRXfiGQHHnTU/edit?gid=1120240224#gid=1120240224) where we infilled the numbers. We're not sure why the numbers are different, presumably it's because one is audited whereas the expenses reported by each Ministry is not.
 
 ## Turn the data into a usable format
 If you're lucky, the data will already come in a CSV or JSON format. If it's published in a PDF, then you'll need to extract the data.
@@ -34,3 +37,6 @@ You can create a script (or ask an LLM to do it) to create the Sankey visualizat
 * [ ] Does Revenue and Spending match the numbers reported in the audited reports?
 * [ ] Gut check – do the groupings make sense? Are there too many small figures that should be grouped together? 
 * [ ] Gut check – does the level of granularity make sense? Do we need to collapse the number of levels? 
+
+## FAQ
+**What if the line-by-line expenses don't match the numbers in the audited reports?**
