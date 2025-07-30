@@ -21,9 +21,9 @@ We're typically looking for two things:
 1. **Granular spending data** – Ideally, line-by-line expenses by ministry. For example, Ontario breaks down each ministry's spending [here](https://www.ontario.ca/page/public-accounts-ontario-2023-24#section-3).
 2. **Audited reports** – These are reviewed by an independent third-party and serve as the source of truth. Ontario's [Annual Reports](https://www.ontario.ca/page/public-accounts-2023-24-annual-report) and [Consolidated Financial Statements](https://www.ontario.ca/page/public-accounts-2023-24-consolidated-financial-statements) are a good example.
 
-Note: Ontario's Annual Report summarizes figures by sector (e.g. health) whereas the line-by-line data is by ministry (e.g. Ministry of Health). These can't be directly compared.
+Note 1: Ontario's Annual Report summarizes figures by sector (e.g. health) whereas the line-by-line data is by ministry (e.g. Ministry of Health). These can't be directly compared. We had to dig in to find *Schedule 4: Expense by Ministry* from the *Consolidated Financial Statements* to reconcile the two.
 
-To reconcile the two, we used *Schedule 4: Expense by Ministry* from the *Consolidated Financial Statements*. We used line-by-line expenses as the baseline and added an `Unreported` line item to every ministry to make the totals match up to the audited reports. See spreadsheet [here](https://docs.google.com/spreadsheets/d/13IXbEx_Lu9FxYSOZkM9BHzHDICauj3TyRXfiGQHHnTU/edit?gid=1120240224#gid=1120240224). It's not clear why the numbers are different – presumably the expenses reported by each Ministry is not audited.
+Note 2: We used unaudited line-by-line expenses as the baseline for the visualization. We added an `Unreported` line item to every ministry to make the totals match up to the audited reports. See spreadsheet [here](https://docs.google.com/spreadsheets/d/13IXbEx_Lu9FxYSOZkM9BHzHDICauj3TyRXfiGQHHnTU/edit?gid=1120240224#gid=1120240224). It's not clear why the numbers are different – presumably the expenses reported by each Ministry is not audited.
 
 ## Turn the data into a usable format
 If you're lucky, the data comes in CSV or JSON. If it's in a PDF, then you'll need to extract the data.
