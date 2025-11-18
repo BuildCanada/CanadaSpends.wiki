@@ -10,7 +10,7 @@ Here's how to create a [visualization](https://canadaspends.com/spending) for yo
 ## Context
 Visualizations are built based on revenue (what the government makes) and expenses (what the government spends). To make them engaging, we go as granular as possible – especially on the spending side – typically 2-4 levels deep.
 
-We use actual actual data from the most recent fiscal year, not budgeted projections. That is, what did the government actually spend, not what did they plan to spend. Fiscal years run from April 1 to March 31, with a delay before the data is released. As of July 2025, the most recent actual data available is for for 2023-2024. 
+We use **actual** data from the most recent fiscal year, not budgeted projections. That is, what did the government actually spend, not what did they plan to spend. Fiscal years run from April 1 to March 31, with a delay before the data is released. As of July 2025, the most recent actual data available is for for 2023-2024. 
 
 
 ## Find the data source
