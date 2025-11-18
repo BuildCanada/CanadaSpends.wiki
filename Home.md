@@ -33,6 +33,7 @@ If you're lucky, the data comes in CSV or JSON. If it's in a PDF, then you'll ne
 Create a script (or ask an LLM) to generate the Sankey diagram. Refer to [federal](https://github.com/BuildCanada/CanadaSpends/blob/main/src/components/Sankey/index.tsx) or [Ontario](https://github.com/BuildCanada/CanadaSpends/blob/main/data/ontario/sankey.json) examples for structure.
 
 ## Verify the data
+* [ ] Are all figures actuals, not budgeted?
 * [ ] Does `Revenue = Spending + Deficit/Surplus`?
 * [ ] Does Revenue and Spending match the audited reports?
 * [ ] Gut check: Do the groupings make sense? Are small amounts better grouped together? 
