@@ -37,3 +37,13 @@ Create a script (or ask an LLM) to generate the Sankey diagram. Refer to [federa
 * [ ] Does Revenue and Spending match the audited reports?
 * [ ] Gut check: Do the groupings make sense? Are small amounts better grouped together? 
 * [ ] Gut check: Is the level of granularity reasonable? Should we collapse the number of levels? 
+
+## Further examples
+### Toronto/Municipal
+The actual spending and revenue data for Toronto was available from 2 resources
+Resource 1: https://www.toronto.ca/city-government/budget-finances/city-finance/annual-financial-report/
+Resource 2: https://open.toronto.ca/dataset/revenues-and-expenses/
+
+The key difference and benefit of using both the sources was the breakdown it provided. Resource 1 had good breakdowns on revenue side which were not available in Resource 2, whereas Resource 2 had good breakdowns on Expense side.
+
+Though using two resources had its own problems as some of the numbers did not match. For example, Transporation expense as per R1 was 4460 mil vs 4518.46 in R2. Total operational revenue in both resources was 18202 mil but the expense total in the final graph had to be adjusted to 16567.19 as compared to 16186 as reported in R1.
