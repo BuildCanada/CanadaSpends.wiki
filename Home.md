@@ -40,9 +40,9 @@ Create a script (or ask an LLM) to generate the Sankey diagram. Refer to [federa
 
 ## Further examples
 ### Toronto/Municipal
-The actual spending and revenue data for Toronto was available from 2 resources
-Resource 1: https://www.toronto.ca/city-government/budget-finances/city-finance/annual-financial-report/
-Resource 2: https://open.toronto.ca/dataset/revenues-and-expenses/
+The actual spending and revenue data for Toronto was available from 2 resources:
+* Resource 1: https://www.toronto.ca/city-government/budget-finances/city-finance/annual-financial-report/
+* Resource 2: https://open.toronto.ca/dataset/revenues-and-expenses/
 
 The key difference and benefit of using both the sources was the breakdown it provided. Resource 1 had good breakdowns on revenue side which were not available in Resource 2, whereas Resource 2 had good breakdowns on Expense side.
 
